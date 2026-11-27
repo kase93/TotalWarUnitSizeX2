@@ -7,7 +7,7 @@ A one-shot Python script that doubles unit sizes and formation depth in a Total 
 
 ## What it does
 
-`unidadesX2.py` parses the EDU file block by block (a block starts at each `type` line) and
+`unit_size_x2.py` parses the EDU file block by block (a block starts at each `type` line) and
 rewrites two fields:
 
 | Field | Transformation |
@@ -25,7 +25,7 @@ Input and output default to `export_descr_unit.txt` → `export_descr_unit_mod.t
 
 - Always back up the original file; the script writes a new file and never edits in place.
 - Units already at or above 240 soldiers will not grow.
-- Comments and console output are in Spanish.
+- The script was originally written in Spanish; code, comments and output are now in English (v1.0.1), with no change in behaviour.
 
 ## Installation
 
@@ -33,7 +33,7 @@ This is a one-shot script, not a drop-in mod. Back up the file first:
 
 ```bash
 cp export_descr_unit.txt export_descr_unit.txt.bak
-python unidadesX2.py          # export_descr_unit.txt -> export_descr_unit_mod.txt
+python unit_size_x2.py          # export_descr_unit.txt -> export_descr_unit_mod.txt
 mv export_descr_unit_mod.txt export_descr_unit.txt
 ```
 
